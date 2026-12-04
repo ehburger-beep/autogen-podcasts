@@ -11,8 +11,18 @@
     <itunes:category text="News"/>
     <itunes:image href="https://ehburger-beep.github.io/autogen-podcasts/f/fbcfdb29f7fbe5f175b555c5bc1c3a57/ernst-daily-briefing/artwork.jpg"/>
     <image><url>https://ehburger-beep.github.io/autogen-podcasts/f/fbcfdb29f7fbe5f175b555c5bc1c3a57/ernst-daily-briefing/artwork.jpg</url><title>Ernst Daily Briefing</title><link>https://ehburger-beep.github.io/autogen-podcasts/f/fbcfdb29f7fbe5f175b555c5bc1c3a57/ernst-daily-briefing</link></image>
-    <lastBuildDate>Thu, 03 Dec 2026 02:28:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:29:16 +0000</lastBuildDate>
 
+    <item>
+      <title>Ernst Daily Briefing — 2026-12-04</title>
+      <description>Ernst Daily Briefing for 2026-12-04.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://ehburger-beep.github.io/autogen-podcasts/f/fbcfdb29f7fbe5f175b555c5bc1c3a57/ernst-daily-briefing/episodes/ernst_daily_briefing_2026-12-04.mp3" length="3002832" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://ehburger-beep.github.io/autogen-podcasts/f/fbcfdb29f7fbe5f175b555c5bc1c3a57/ernst-daily-briefing/episodes/ernst_daily_briefing_2026-12-04.mp3</guid>
+      <itunes:author>Ernst</itunes:author>
+      <itunes:duration>00:08:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ernst Daily Briefing — 2026-12-03</title>
       <description>Ernst Daily Briefing for 2026-12-03.</description>
@@ -65,18 +75,5 @@
       <itunes:duration>00:04:38</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
-    <item>
-      <title>Ernst Daily Briefing — 2026-11-26</title>
-      <description>Ernst Daily Briefing for 2026-11-26.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://ehburger-beep.github.io/autogen-podcasts/f/fbcfdb29f7fbe5f175b555c5bc1c3a57/ernst-daily-briefing/episodes/ernst_daily_briefing_2026-11-26.mp3" length="2437200" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://ehburger-beep.github.io/autogen-podcasts/f/fbcfdb29f7fbe5f175b555c5bc1c3a57/ernst-daily-briefing/episodes/ernst_daily_briefing_2026-11-26.mp3</guid>
-      <itunes:author>Ernst</itunes:author>
-      <itunes:duration>00:06:46</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-
-
-
 </channel>
 </rss>
